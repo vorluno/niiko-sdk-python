@@ -1,4 +1,4 @@
-"""GENERATED from the niiko action manifest — plan dcf053ee9096. Do not edit by hand.
+"""GENERATED from the niiko action manifest — plan 652f48a0c4ff. Do not edit by hand.
 
 Every method here exists because an action is DECLARED public. If the server answers "not_exposed", this copy
 of the SDK is newer than the deployment — not that you got the name wrong.
@@ -327,7 +327,7 @@ class SearchClientsOutput:
 
 
 # The reasons crm.clients_search declares. One outside this list is a server fault, not a state.
-SEARCHCLIENTS_REASONS = ("invalid_input", "role_forbidden", "grant_off", "reads_need_a_person",)
+SEARCHCLIENTS_REASONS = ("invalid_input", "role_forbidden", "module_not_in_plan", "grant_off", "reads_need_a_person",)
 
 
 @dataclass
@@ -348,7 +348,7 @@ class GetCollectionsOutput:
 
 
 # The reasons kiipu.collections_get declares. One outside this list is a server fault, not a state.
-GETCOLLECTIONS_REASONS = ("invalid_input", "role_forbidden", "grant_off", "reads_need_a_person",)
+GETCOLLECTIONS_REASONS = ("invalid_input", "role_forbidden", "module_not_in_plan", "grant_off", "reads_need_a_person",)
 
 
 @dataclass
@@ -369,7 +369,7 @@ class GetCollectedMonthOutput:
 
 
 # The reasons kiipu.collected_month_get declares. One outside this list is a server fault, not a state.
-GETCOLLECTEDMONTH_REASONS = ("invalid_input", "role_forbidden", "grant_off", "reads_need_a_person",)
+GETCOLLECTEDMONTH_REASONS = ("invalid_input", "role_forbidden", "module_not_in_plan", "grant_off", "reads_need_a_person",)
 
 
 @dataclass
@@ -386,7 +386,7 @@ class ListClientInvoicesOutput:
 
 
 # The reasons kiipu.client_invoices_list declares. One outside this list is a server fault, not a state.
-LISTCLIENTINVOICES_REASONS = ("invalid_input", "role_forbidden", "grant_off", "reads_need_a_person", "ambiguous", "not_found",)
+LISTCLIENTINVOICES_REASONS = ("invalid_input", "role_forbidden", "module_not_in_plan", "grant_off", "reads_need_a_person", "ambiguous", "not_found",)
 
 
 @dataclass
@@ -404,7 +404,7 @@ class GetConversationsWaitingOutput:
 
 
 # The reasons miira.conversations_waiting_get declares. One outside this list is a server fault, not a state.
-GETCONVERSATIONSWAITING_REASONS = ("invalid_input", "role_forbidden", "grant_off", "reads_need_a_person",)
+GETCONVERSATIONSWAITING_REASONS = ("invalid_input", "role_forbidden", "module_not_in_plan", "grant_off", "reads_need_a_person",)
 
 
 @dataclass
@@ -426,7 +426,7 @@ class GetAgendaOutput:
 
 
 # The reasons ciita.agenda_get declares. One outside this list is a server fault, not a state.
-GETAGENDA_REASONS = ("invalid_input", "role_forbidden", "grant_off", "reads_need_a_person",)
+GETAGENDA_REASONS = ("invalid_input", "role_forbidden", "module_not_in_plan", "grant_off", "reads_need_a_person",)
 
 
 @dataclass
@@ -445,7 +445,7 @@ class GetFunnelOutput:
 
 
 # The reasons miira.funnel_get declares. One outside this list is a server fault, not a state.
-GETFUNNEL_REASONS = ("invalid_input", "role_forbidden", "grant_off", "reads_need_a_person",)
+GETFUNNEL_REASONS = ("invalid_input", "role_forbidden", "module_not_in_plan", "grant_off", "reads_need_a_person",)
 
 
 @dataclass
@@ -464,7 +464,7 @@ class GetMonthResultOutput:
 
 
 # The reasons kiipu.month_result_get declares. One outside this list is a server fault, not a state.
-GETMONTHRESULT_REASONS = ("invalid_input", "role_forbidden", "grant_off", "reads_need_a_person",)
+GETMONTHRESULT_REASONS = ("invalid_input", "role_forbidden", "module_not_in_plan", "grant_off", "reads_need_a_person",)
 
 
 @dataclass
@@ -486,7 +486,7 @@ class GetMonthSummaryOutput:
 
 
 # The reasons crm.month_summary_get declares. One outside this list is a server fault, not a state.
-GETMONTHSUMMARY_REASONS = ("invalid_input", "role_forbidden", "grant_off", "reads_need_a_person",)
+GETMONTHSUMMARY_REASONS = ("invalid_input", "role_forbidden", "module_not_in_plan", "grant_off", "reads_need_a_person",)
 
 
 @dataclass
@@ -502,7 +502,7 @@ class SearchCatalogOutput:
 
 
 # The reasons miira.catalog_search declares. One outside this list is a server fault, not a state.
-SEARCHCATALOG_REASONS = ("invalid_input", "role_forbidden", "grant_off", "reads_need_a_person",)
+SEARCHCATALOG_REASONS = ("invalid_input", "role_forbidden", "module_not_in_plan", "grant_off", "reads_need_a_person",)
 
 
 @dataclass
@@ -517,7 +517,7 @@ class SearchKnowledgeOutput:
 
 
 # The reasons miira.knowledge_search declares. One outside this list is a server fault, not a state.
-SEARCHKNOWLEDGE_REASONS = ("invalid_input", "role_forbidden", "grant_off", "reads_need_a_person",)
+SEARCHKNOWLEDGE_REASONS = ("invalid_input", "role_forbidden", "module_not_in_plan", "grant_off", "reads_need_a_person",)
 
 
 @dataclass
@@ -535,7 +535,7 @@ class GetClientBalanceOutput:
 
 
 # The reasons kiipu.client_balance_get declares. One outside this list is a server fault, not a state.
-GETCLIENTBALANCE_REASONS = ("invalid_input", "role_forbidden", "grant_off", "reads_need_a_person", "ambiguous", "not_found",)
+GETCLIENTBALANCE_REASONS = ("invalid_input", "role_forbidden", "module_not_in_plan", "grant_off", "reads_need_a_person", "ambiguous", "not_found",)
 
 
 @dataclass
@@ -553,7 +553,7 @@ class GetClientOverviewOutput:
 
 
 # The reasons crm.client_overview_get declares. One outside this list is a server fault, not a state.
-GETCLIENTOVERVIEW_REASONS = ("invalid_input", "role_forbidden", "grant_off", "reads_need_a_person", "ambiguous", "not_found",)
+GETCLIENTOVERVIEW_REASONS = ("invalid_input", "role_forbidden", "module_not_in_plan", "grant_off", "reads_need_a_person", "ambiguous", "not_found",)
 
 
 @dataclass
@@ -573,7 +573,7 @@ class GetAgentConfigOutput:
 
 
 # The reasons miira.agent_config_get declares. One outside this list is a server fault, not a state.
-GETAGENTCONFIG_REASONS = ("invalid_input", "role_forbidden", "grant_off", "reads_need_a_person",)
+GETAGENTCONFIG_REASONS = ("invalid_input", "role_forbidden", "module_not_in_plan", "grant_off", "reads_need_a_person",)
 
 
 class Niiko:
@@ -732,7 +732,7 @@ class Niiko:
     def quoted_broadcast(
         self, input: QuotedBroadcastInput, idempotency_key: Optional[str] = None
     ) -> Result:
-        """Quotes sending the SAME WhatsApp message to several clients named by name (up to 50). Sends NOTHING: per client, it says whether the text goes as-is (24-hour window open, free), whether an approved template is needed and what it costs, or why that client cannot be messaged. Returns a signed quote valid for 15 minutes; to send, call miira.broadcast_sent with it. Show the quote to the person first. Optional `purpose`: `notice` (default) is the usual notice; `promotion` NEVER sends free text, even with the window open, and requires an approved MARKETING template (otherwise plantilla_invalida): it only reaches clients with granted marketing consent (no_marketing_consent otherwise) and leaves US numbers out (us_moratorium). In a promotion `message` is never sent: what goes is the template with its `templateValues`. Use `promotion` for offers and campaigns, never for a reply or a notice.
+        """Quotes sending the SAME WhatsApp message to several clients named by name (up to 50). Sends NOTHING: per client, it says whether the text goes as-is (24-hour window open; free up to 1,000 a month per number, then Meta's service rate), whether an approved template is needed and what it costs, or why that client cannot be messaged. Returns a signed quote valid for 15 minutes; sending is a separate action, miira.broadcast_sent, which takes this quote. Optional `purpose`: `notice` (default) is the usual notice; `promotion` NEVER sends free text, even with the window open, and requires an approved MARKETING template (otherwise plantilla_invalida): it only reaches clients with granted marketing consent (no_marketing_consent otherwise) and leaves US numbers out (us_moratorium). In a promotion `message` is never sent: what goes is the template with its `templateValues`. `promotion` is meant for offers and campaigns; replies and notices are `notice`.
 
         miira.broadcast_quoted v1 — scope miira.broadcast_quoted@1.
 
@@ -743,7 +743,7 @@ class Niiko:
     def sent_broadcast(
         self, input: SentBroadcastInput, idempotency_key: Optional[str] = None
     ) -> Result:
-        """Sends the WhatsApp broadcast quoted by miira.broadcast_quoted, exactly to whom and how the quote said. If anything changed (window, consent, rate) it refuses with a new quote to confirm again. Costs money when templates are involved: do not call it without the person having seen the cost.
+        """Sends the WhatsApp broadcast quoted by miira.broadcast_quoted, exactly to whom and how the quote said. If anything changed (window, consent, rate) it refuses with a new quote to confirm again. Costs money when templates are involved: the cost is the one shown in the quote.
 
         miira.broadcast_sent v1 — scope miira.broadcast_sent@1.
 
